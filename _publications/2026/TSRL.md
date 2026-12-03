@@ -16,6 +16,6 @@ authors:
   - Sijie Ruan
   - Yuxuan Liang
 links:
-  Code: https://thunderlrr.github.io/songxinlei.github.io/
+  Code: https://github.com/awhiteawhite/TSRL_SensUAV
   Paper: https://arxiv.org/pdf/2607.18874
 ---
