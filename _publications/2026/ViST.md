@@ -17,6 +17,6 @@ authors:
   - Xingchen Zou
   - Yuxuan Liang
 links:
-  Code: https://thunderlrr.github.io/songxinlei.github.io/
+  Code: https://github.com/RWLinno/ViST
   Paper: https://dl.acm.org/doi/abs/10.1145/3767308.3834915
 ---
