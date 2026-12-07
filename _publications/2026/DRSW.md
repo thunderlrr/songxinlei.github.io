@@ -2,7 +2,7 @@
 title: "Dynamic Relocation of Shared Weighbridges for Cost- and Carbon-Efficient Ready-Mixed Concrete Logistics"
 date: 2026-12-07 00:00:00 +0800
 selected: true
-pub:            "arxiv"
+pub:            "AAAI (CCF-A) 2027, Monteral, Canada"
 # pub_pre:        "Submitted to CIKM 2026"
 # pub_post: "Under review."
 # pub_last: ' <span class="badge badge-pill badge-publication badge-warning">Poster</span>'
