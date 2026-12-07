@@ -1,10 +1,10 @@
 ---
-title: "Dynamic Location Planning For Shared Weighbridges In Ready-Mixed Concrete Logistics"
-date: 2026-02-02 00:00:00 +0800
-selected: false
-# pub:            "arxiv"
+title: "Dynamic Relocation of Shared Weighbridges for Cost- and Carbon-Efficient Ready-Mixed Concrete Logistics"
+date: 2026-12-07 00:00:00 +0800
+selected: true
+pub:            "arxiv"
 # pub_pre:        "Submitted to CIKM 2026"
-pub_post: "Under review."
+# pub_post: "Under review."
 # pub_last: ' <span class="badge badge-pill badge-publication badge-warning">Poster</span>'
 
 cover: /assets/images/covers/DRSW.png
